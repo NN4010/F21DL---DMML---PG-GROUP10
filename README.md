@@ -104,13 +104,25 @@ to `results/` for the report.
 
 ## Team
 
-| Member | ID | Responsibility
-| --- | --- | --- |
-| NOURIN NAWSHAD | H00504162 | |
-| MOHAMMAD FAIZAN YUNUS AGWAN | H00538019 | |
-| ATHARV BHARAT GHADGE | H00529734 | |
-| NASHITAH ABDIA SHAHID | H00555549 | |
-| MOHAMMED ZAHID HASAN | H00531061 | |
+| Member | ID | Responsibility | %
+| --- | --- | --- | --- |
+| NOURIN NAWSHAD | H00504162 |Set up the environment and loaded the three datasets,  cleaned the data and 
+prevented label leakage. Built the stratified split and pre-processing 
+pipeline. Produced the exploratory figures.Contributed in all tasks | 20% |
+| NASHITAH ABDIA SHAHID | H00555549 |Ranked the features. Applied k-means, GMM(EM), hierarchical and 
+DBSCAN clustering. Trained the baseline classifiers. Tuned the single 
+models and ensembles. Contributed in all tasks.  | 20% |
+| MOHAMMAD FAIZAN YUNUS AGWAN | H00538019 | Built the interpretable trees and compared the 
+imbalance handling methods. Created the stack ensembles and SHAP 
+explanations. Trained and tuned the MLP, prepared the image data and 
+trained the small CNN. Contributed in all tasks.  | 20% |
+| MOHAMMED ZAHID HASAN | H00531061 |Trained the pixel baselines and fine tuned EfficientNetB0. Produced the 
+confusion matrix and Grad-CAM explanations. Computed the pre-class 
+metrics, selected the final models and analysed the critical class. 
+Contributed in all tasks.  |20% |
+| ATHARV BHARAT GHADGE | H00529734 |Analysed errors and confidence per scan plane. Compare all models and 
+gathered the hypothesis evidence. Built the triage layer and Gradio 
+dashboard. Wrote the limitations. Contributed in all tasks.  |20% |
 
 ---
 
